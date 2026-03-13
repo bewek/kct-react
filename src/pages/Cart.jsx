@@ -112,7 +112,10 @@ const Cart = () => {
           .toFixed(2)}
       </div>
 
-      <button style={styles.removeBtn} onClick={handleCheckout}>
+      <button
+        className="mt-3 p-3 bg-primary text-white rounded font-semibold cursor-pointer"
+        onClick={handleCheckout}
+      >
         Place Order
       </button>
     </div>

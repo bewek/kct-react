@@ -17,35 +17,43 @@ const Home = () => {
     // dispatch(clearItemToCart());
   };
   return (
-    <div style={styles.container}>
-      <div style={styles.card}>
-        <div style={styles.imageWrapper}>
-          <img
-            src="https://img.drz.lazcdn.com/static/np/p/50f9f56fdc8981e775704eb3ef20cf39.jpg_720x720q80.jpg"
-            alt="Product"
-            style={styles.image}
-          />
-        </div>
+    // <div style={styles.container}>
+    //   <div style={styles.card}>
+    //     <div style={styles.imageWrapper}>
+    //       <img
+    //         src="https://img.drz.lazcdn.com/static/np/p/50f9f56fdc8981e775704eb3ef20cf39.jpg_720x720q80.jpg"
+    //         alt="Product"
+    //         style={styles.image}
+    //       />
+    //     </div>
 
-        <div style={styles.content}>
-          <h2 style={styles.title}>Wireless Headphones</h2>
-          <p style={styles.price}>Rs. 3,500</p>
-          <p style={styles.description}>
-            High quality wireless headphones with noise cancellation, long
-            battery life and premium sound.
-          </p>
+    //     <div style={styles.content}>
+    //       <h2 style={styles.title}>Wireless Headphones</h2>
+    //       <p style={styles.price}>Rs. 3,500</p>
+    //       <p style={styles.description}>
+    //         High quality wireless headphones with noise cancellation, long
+    //         battery life and premium sound.
+    //       </p>
 
-          <button style={styles.button} onClick={handleAdd}>
-            Add to Cart
-          </button>
-          <button style={styles.removebutton} onClick={handleRemove}>
-            Remove from Cart
-          </button>
-          <button style={styles.button} onClick={handleClear}>
-            Clear Cart
-          </button>
-        </div>
-      </div>
+    //       <button style={styles.button} onClick={handleAdd}>
+    //         Add to Cart
+    //       </button>
+    //       <button style={styles.removebutton} onClick={handleRemove}>
+    //         Remove from Cart
+    //       </button>
+    //       <button style={styles.button} onClick={handleClear}>
+    //         Clear Cart
+    //       </button>
+    //     </div>
+    //   </div>
+    // </div>
+    <div>
+      <p className="text-primary text-center pt-10 text-[28px] font-primary">
+        Hello
+      </p>
+      <p className="text-secondary text-center pt-10 text-[28px] font-secondary">
+        helllll
+      </p>
     </div>
   );
 };
