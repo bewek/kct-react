@@ -47,14 +47,7 @@ const Home = () => {
     //     </div>
     //   </div>
     // </div>
-    <div>
-      <p className="text-primary text-center pt-10 text-[28px] font-primary">
-        Hello
-      </p>
-      <p className="text-secondary text-center pt-10 text-[28px] font-secondary">
-        helllll
-      </p>
-    </div>
+    <div></div>
   );
 };
 
