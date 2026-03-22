@@ -18,7 +18,8 @@ const Cart = () => {
   }, [cartItem]);
 
   const manageCartQuantity = (id, q) => {
-    let quantity = parseInt(q) > 1 ? parseInt : 1;
+    console.log(id, q);
+    let quantity = parseInt(q) > 1 ? parseInt(q) : 1;
     const addedCartItem = cartData.map((item) => {
       return item.id == id ? { ...item, quantity } : item;
     });

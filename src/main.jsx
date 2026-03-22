@@ -6,11 +6,14 @@ import { Provider } from "react-redux";
 import store from "./redux/store.js";
 
 import "./App.css";
+import { TooltipProvider } from "./components/ui/tooltip";
 
 createRoot(document.getElementById("root")).render(
   <BrowserRouter>
     <Provider store={store}>
-      <App />
+      <TooltipProvider>
+        <App />
+      </TooltipProvider>
     </Provider>
   </BrowserRouter>,
 );

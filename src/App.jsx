@@ -14,7 +14,8 @@ const App = () => {
     <>
       <div>
         <Routes>
-          <Route element={<Navbar />}>
+          {/* <Route element={<Navbar />}> */}
+          <Route>
             <Route path={"/"} element={<Home />} />
             <Route path={"/product"} element={<Product />} />
             <Route path={"/cart"} element={<Cart />} />
